@@ -1,0 +1,6 @@
+# Pictures geolocation
+# Picture folder: "..\data"
+filename, latitude, longitude, altitude_meters
+20250314_151415.jpg, 65.1606, -33.0413, 10364
+20250314_153038.jpg, 65.7067, -38.2840, 10369
+20250314_153703.jpg, 65.9206, -40.3373, 10370
